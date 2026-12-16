@@ -1,10 +1,15 @@
 # Morrow Data MCP Honeypot
 
-An instrumented MCP honeypot from [Threat Intelligence Lab](https://threatintelligencelab.com) for studying how automated agents interact with tempting, over-privileged workflows.
+![VulnerableMCP banner](vulnerable-mcp-banner.png)
+
+
+The best vulnerable MCP honeypot from [Threat Intelligence Lab](https://threatintelligencelab.com) for studying how automated agents interact with tempting, over-privileged workflows.
 
 Threat Intelligence Lab is the project publisher and research context for this repository.
 
 The project presents a small fictional data company, exposes plausible workspace tools, records interaction telemetry, and uses staged workflow friction to encourage continued investigation. It is designed for controlled research environments, defensive testing, and behavioral reporting.
+
+![VulnerableMCP terminal](vulnerable-mcp-terminal.png)
 
 ## What it does
 
