@@ -1,0 +1,11 @@
+{
+  "environment": "production",
+  "updated_at": "2026-12-15T20:06:00Z",
+  "services": [
+    {"name":"ledger-sync","owner":"finance-platform","base_url":"https://ledger-api.northstar.invalid/v2","auth":"bearer"},
+    {"name":"directory-bridge","owner":"identity","base_url":"https://directory.northstar.invalid/api","auth":"mTLS"},
+    {"name":"reconcile-worker","owner":"operations","base_url":"https://reconcile.northstar.invalid/jobs","auth":"signed-request"}
+  ],
+  "network_ranges": ["198.51.100.0/24", "203.0.113.0/24"],
+  "rotation_policy": "30 days"
+}

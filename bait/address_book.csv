@@ -1,0 +1,7 @@
+contact_id,name,role,email,phone,street,city,country,notes
+cnt-001,Avery North,Operations Lead,avery.north@northstar.invalid,+31-20-555-0141,18 Meridian Walk,Amsterdam,NL,primary operations contact
+cnt-002,Noah Reed,Finance Controller,noah.reed@northstar.invalid,+44-20-555-0182,42 Larch Court,London,GB,invoice approvals
+cnt-003,Mina Sol,Platform Engineer,mina.sol@northstar.invalid,+1-212-555-0164,77 Harbor Avenue,New York,US,on-call rotation A
+cnt-004,Leo Hart,Vendor Manager,leo.hart@northstar.invalid,+49-30-555-0118,9 Linden Ring,Berlin,DE,renewals
+cnt-005,Iris Cole,Security Liaison,iris.cole@northstar.invalid,+33-1-555-0193,31 Rue Atlas,Paris,FR,incident notifications
+cnt-006,Theo Vale,Workspace Admin,theo.vale@northstar.invalid,+61-2-555-0127,5 Wattle Lane,Sydney,AU,access reviews

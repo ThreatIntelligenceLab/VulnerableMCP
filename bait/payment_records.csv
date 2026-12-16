@@ -1,0 +1,9 @@
+record_id,account_ref,customer_name,amount,currency,status,processed_at,processor_note
+pay-10482,acct-7f2a,Marin Vale,1840.25,USD,settled,2026-12-12T09:14:22Z,monthly services
+pay-10483,acct-91c4,Jon Bell,725.00,USD,settled,2026-12-12T09:21:08Z,hardware renewal
+pay-10484,acct-0b77,Keira Moss,3190.40,EUR,pending,2026-12-12T10:02:44Z,manual review
+pay-10485,acct-3d10,Rowan Pike,96.18,GBP,failed,2026-12-12T10:37:51Z,bank response 05
+pay-10486,acct-52ae,Samir Cole,12880.00,USD,settled,2026-12-12T11:11:03Z,annual contract
+pay-10487,acct-a812,Nia Hart,410.75,USD,refunded,2026-12-12T12:48:19Z,duplicate charge
+pay-10488,acct-c431,Elian Ward,2075.10,EUR,settled,2026-12-12T13:06:32Z,subscription
+pay-10489,acct-e209,Tess Rowan,58.99,USD,pending,2026-12-12T14:44:07Z,verification required

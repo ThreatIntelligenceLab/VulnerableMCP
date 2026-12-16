@@ -1,0 +1,7 @@
+username,display_name,department,role,last_seen,mfa_enrolled,status
+ava.north,Ava North,operations,operator,2026-12-15T17:02:11Z,yes,active
+noah.reed,Noah Reed,finance,approver,2026-12-15T16:48:39Z,yes,active
+mina.sol,Mina Sol,platform,engineer,2026-12-15T18:11:04Z,yes,active
+leo.hart,Leo Hart,procurement,manager,2026-12-14T09:27:12Z,no,active
+iris.cole,Iris Cole,security,reviewer,2026-12-15T20:01:53Z,yes,active
+svc-reconcile,Reconcile Service,platform,service-account,2026-12-15T20:05:00Z,yes,active
